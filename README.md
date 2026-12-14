@@ -13,13 +13,13 @@ own startup code.
 In Unity, open Window > Package Manager > + > Add package from git URL and enter:
 
 ```text
-https://github.com/MightyS-dev/pulse-unity.git#0.9.8
+https://github.com/MightyS-dev/pulse-unity.git#1.0.0
 ```
 
 Or add this line to the `dependencies` of `Packages/manifest.json` (the package name must be exactly `dev.mightys.pulse`):
 
 ```json
-"dev.mightys.pulse": "https://github.com/MightyS-dev/pulse-unity.git#0.9.8"
+"dev.mightys.pulse": "https://github.com/MightyS-dev/pulse-unity.git#1.0.0"
 ```
 
 The part after `#` pins the version; change it to move to a newer release. Use Unity 2022.3 LTS or newer and the

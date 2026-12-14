@@ -1,0 +1,5 @@
+{
+  "name": "Mightys.Pulse.ControlDemo",
+  "rootNamespace": "Mightys.Pulse.Samples",
+  "references": [ "Mightys.Pulse" ]
+}
